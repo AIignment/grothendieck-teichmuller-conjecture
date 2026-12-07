@@ -25,7 +25,7 @@ Let G_Q=Gal(Qbar/Q). Let GT-hat be Drinfeld's original profinite Grothendieck-Te
 
 ## Steps
 
-- [[programs/grothendieck-teichmuller-conjecture/pm-082-formalize|Formalize Grothendieck–Teichmüller Conjecture in Lean 4]] `verified` · w20
+- [[programs/grothendieck-teichmuller-conjecture/pm-082-formalize|Formalize Grothendieck–Teichmüller Conjecture in Lean 4]] `open` · w20
 - [[programs/grothendieck-teichmuller-conjecture/pm-082-frontier|Map barriers, subcases & attack frontier for Grothendieck–Teichmüller Conjecture]] `verified` · w30
 
 <!-- agihome:end -->

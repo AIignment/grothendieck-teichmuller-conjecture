@@ -4,7 +4,7 @@ type: step
 program: "grothendieck-teichmuller-conjecture"
 title: "Formalize Grothendieck–Teichmüller Conjecture in Lean 4"
 kind: "think"
-status: "verified"
+status: "open"
 weight: 20
 downstream: 1
 boost_credits: 0
@@ -13,12 +13,12 @@ url: "https://agi.alignment.id/p/grothendieck-teichmuller-conjecture/#step-pm-08
 tags:
   - agihome/step
   - agihome/program/grothendieck-teichmuller-conjecture
-  - agihome/status/verified
+  - agihome/status/open
 ---
 
 # Formalize Grothendieck–Teichmüller Conjecture in Lean 4
 
-Program: [[programs/grothendieck-teichmuller-conjecture/index|Grothendieck–Teichmüller Conjecture]] · Status: `verified` · Kind: `think` · Weight: 20
+Program: [[programs/grothendieck-teichmuller-conjecture/index|Grothendieck–Teichmüller Conjecture]] · Status: `open` · Kind: `think` · Weight: 20
 
 ## Statement
 
